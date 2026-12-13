@@ -12,6 +12,17 @@ The computer-vision part of the Multimodal Dental Assistant: a ResNet18 that rea
 
 Everything is prefixed `dental_` on purpose: the repository already holds `chatbotipynb.ipynb` and `complete_dataset.csv`, and a bare `cv_model.pt` would be overwritten by the next person who commits one.
 
+## The dataset
+
+The models train on the COde (Casangels Oro-dental) dataset: 8,775 checkups, 4,800 patients, 49,938 photographs and 8,056 radiographs, plus `complete_dataset.csv` with the clinician notes.
+
+- **Download:** https://drive.google.com/file/d/1pyGtiw83Vo8EKq_KJQB-rWYWYtw7gxh7/view?usp=sharing (anyone with the link can open it)
+- **File:** `COde-Dataset (1).zip`, 963,785,879 bytes (about 963 MB). sha256 `f4e5664ef4d57caa7ecdf68963551dccf0053e380efeb2f198f1cd5d2d68781d`; check it after downloading.
+- **Licence:** CC BY 4.0, DOI 10.57967/hf/6421. Attribution is required, and the dataset's Data Usage Agreement forbids any attempt to re-identify a patient and limits use to research, education and development. This Drive copy is the same public COde dataset, not a modified version of it.
+- **The notebook downloads it automatically.** Section 2 fetches the same zip from the dataset's public home, checks the byte count and unpacks it to `/content/COde` on Colab (the notebook output folder on Kaggle). The Drive link above is only needed if you want the file on your own machine.
+- It is not committed to this repository: GitHub blocks any single file over 100 MB, and a repository carrying a gigabyte of images is slow for everyone to clone.
+- To work from a local copy, unpack the zip so that `complete_dataset.csv` and `Images/` sit in the same folder, and point the notebook at that folder.
+
 ## The weights are not here
 
 `dental_image_model_resnet18.pt` is produced by training and is about 45 MB, so it is not committed. To get it:
