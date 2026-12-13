@@ -7,13 +7,13 @@ The models in this repository train on the **COde (Casangels Oro-dental)** datas
 - **Link:** https://drive.google.com/file/d/1pyGtiw83Vo8EKq_KJQB-rWYWYtw7gxh7/view?usp=sharing (anyone with the link can open it)
 - **File:** `COde-Dataset (1).zip`
 - **Size:** 963,785,879 bytes, about 963 MB
-- **sha256:** `f4e5664ef4d57caa7ecdf68963551dccf0053e380efeb2f198f1cd5d2d68781d`
-
-Check the hash after downloading and before unpacking:
+- **sha256:** `f4e5664ef4d57caa7ecdf68963551dccf0053e380efeb2f198f1cd5d2d68781d`. This is the checksum of the upstream COde archive at the dataset's public source, which this Drive copy is meant to mirror. It was not computed on the Drive file itself, and matching byte counts alone do not prove the bytes are identical, so check the copy you downloaded:
 
 ```bash
 sha256sum "COde-Dataset (1).zip"
 ```
+
+If it matches, you have the same archive as upstream. If it does not, tell me before using the data, because the copy has been modified.
 
 ## Licence and limits
 
